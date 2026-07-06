@@ -5,7 +5,7 @@ This code example shows how to configure the fault subsystem and describes its o
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce242311-fault-report-configuration)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDIzMTEiLCJTcGVjIE51bWJlciI6IjAwMi00MjMxMSIsIkRvYyBUaXRsZSI6IkZhdWx0IHJlcG9ydCBjb25maWd1cmF0aW9uIiwicmlkIjoibWFzYWhpZGUua2FyaW5vQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4xLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDIzMTEiLCJTcGVjIE51bWJlciI6IjAwMi00MjMxMSIsIkRvYyBUaXRsZSI6IkZhdWx0IHJlcG9ydCBjb25maWd1cmF0aW9uIiwicmlkIjoibWFzYWhpZGUua2FyaW5vQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4yLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
 
 
 ## Requirements
@@ -289,7 +289,7 @@ Document title: *CE242311* – *Fault report configuration*
  ------- | ---------------------
  1.0.0   | New code example
  1.1.0   | Added support for KIT_T2G_B-H-16M_LITE, and updated to support ModusToolbox&trade; v3.7
-
+ 1.2.0   | Updated design.modus of the KIT_T2G_B-H-16M_LITE and KIT_T2G_C-2D-4M_LITE for addressing CLK warning     |
 <br>
 
 

@@ -144,7 +144,7 @@ void handle_Fault_IRQ(void)
     cy_en_SysFault_source_t errorSource = Cy_SysFault_GetErrorSource(FAULT_STRUCT0);
 
     /* Display the fault information */
-    if(errorSource == CY_SYSFAULT_RAMC0_C_ECC)
+    if(errorSource == (cy_en_SysFault_source_t)CY_SYSFAULT_RAMC0_C_ECC)
     {
         printf("CY_SYSFAULT_RAMC0_C_ECC fault detected in structure 0:\r\n");
         printf("Address:     0x%08" PRIx32 "\r\n", faultAddress);
@@ -195,8 +195,8 @@ void init_Fault(cy_stc_SysFault_t *config)
 {
     /* clear status */
     Cy_SysFault_ClearStatus(FAULT_STRUCT0);
-    Cy_SysFault_SetMaskByIdx(FAULT_STRUCT0, CY_SYSFAULT_RAMC0_C_ECC);
-    Cy_SysFault_SetMaskByIdx(FAULT_STRUCT0, CY_SYSFAULT_RAMC0_NC_ECC);
+    Cy_SysFault_SetMaskByIdx(FAULT_STRUCT0, (cy_en_SysFault_source_t)CY_SYSFAULT_RAMC0_C_ECC);
+    Cy_SysFault_SetMaskByIdx(FAULT_STRUCT0, (cy_en_SysFault_source_t)CY_SYSFAULT_RAMC0_NC_ECC);
     Cy_SysFault_SetInterruptMask(FAULT_STRUCT0);
     if (Cy_SysFault_Init(FAULT_STRUCT0, config) != CY_SYSFAULT_SUCCESS)
     {
