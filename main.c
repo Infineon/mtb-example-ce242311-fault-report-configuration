@@ -6,8 +6,9 @@
 *
 * Related Document: See README.md
 *
+*
 *******************************************************************************
-* (c) 2025-2026, Infineon Technologies AG, or an affiliate of Infineon
+* (c) 2024-2026, Infineon Technologies AG, or an affiliate of Infineon
 * Technologies AG. All rights reserved.
 * This software, associated documentation and materials ("Software") is
 * owned by Infineon Technologies AG or one of its affiliates ("Infineon")
@@ -109,7 +110,7 @@ const cy_stc_SysFault_t FAULT_CFG_RESET =
 /* Configure Interrupt for Fault structure */
 const cy_stc_sysint_t IRQ_CFG =
 {
-    .intrSrc = ((NvicMux3_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | cpuss_interrupts_fault_0_IRQn),
+    .intrSrc = ((cy_sysint_int_src_t)((NvicMux3_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | cpuss_interrupts_fault_0_IRQn)),
     .intrPriority = 2UL
 };
 
@@ -447,8 +448,10 @@ int main(void)
     __enable_irq();
 
     /* Disabled I/D-cache */
+#if defined (CY_DEVICE_TVIIBH8M)
     SCB_DisableICache();
     SCB_DisableDCache();
+#endif
 
     /* Debug UART init */
     result = (cy_rslt_t)Cy_SCB_UART_Init(UART_HW, &UART_config, &UART_context);
